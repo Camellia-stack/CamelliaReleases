@@ -1,0 +1,27 @@
+{
+  "name": "Camellia",
+  "identifier": "com.camellia.music.native.source",
+  "sourceURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/source.json",
+  "apps": [
+    {
+      "name": "Camellia",
+      "bundleIdentifier": "com.camellia.music.native",
+      "developerName": "Vesper",
+      "localizedDescription": "山茶花音乐 Camellia Music",
+      "iconURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/icon.png",
+      "tintColor": "#E58AB5",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-17",
+          "localizedDescription": "Camellia 1.0 正式版：发现、搜索、我的音乐库、歌单与排行榜、真交叉淡入淡出、歌词滚动、锁屏控制、应用内检查更新。",
+          "downloadURL": "https://github.com/Camellia-stack/CamelliaReleases/releases/download/v1.0/CamelliaMusic-v1.0-unsigned.ipa",
+          "size": 0,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
