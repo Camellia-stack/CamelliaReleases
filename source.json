@@ -12,6 +12,15 @@
       "tintColor": "#E58AB5",
       "versions": [
         {
+          "version": "1.1.3",
+          "buildVersion": "5",
+          "date": "2026-12-19",
+          "localizedDescription": "修复主页歌单点开卡死；修复全屏播放页点底部空白穿透到搜索。",
+          "downloadURL": "https://github.com/Camellia-stack/CamelliaReleases/releases/download/v1.1.3/CamelliaMusic-v1.1.3-unsigned.ipa",
+          "size": 3949901,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-17",
