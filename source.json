@@ -2,14 +2,14 @@
   "name": "Camellia",
   "identifier": "com.camellia.music.native.source",
   "sourceURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/icon-v2.png",
+  "iconURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/icon.png",
   "apps": [
     {
       "name": "Camellia",
       "bundleIdentifier": "com.camellia.music.native",
       "developerName": "Vesper",
       "localizedDescription": "山茶花音乐 Camellia Music",
-      "iconURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/icon-v2.png",
+      "iconURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/icon.png",
       "tintColor": "#E58AB5",
       "versions": [
         {
