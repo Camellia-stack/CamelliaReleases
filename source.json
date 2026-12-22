@@ -2,6 +2,7 @@
   "name": "Camellia",
   "identifier": "com.camellia.music.native.source",
   "sourceURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/Camellia-stack/CamelliaReleases/main/icon.png",
   "apps": [
     {
       "name": "Camellia",
