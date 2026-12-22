@@ -10,12 +10,6 @@
 iPhone · Mac · Windows 同一种审美
 
 <p>
-  <a href="https://github.com/Camellia-stack/CamelliaReleases/releases/latest"><img src="https://img.shields.io/github/v/release/Camellia-stack/CamelliaReleases?style=flat-square&label=%E6%9C%80%E6%96%B0%E7%89%88&color=4B3BB5" alt="release"></a>
-  <a href="https://github.com/Camellia-stack/CamelliaReleases/releases"><img src="https://img.shields.io/github/downloads/Camellia-stack/CamelliaReleases/total?style=flat-square&label=%E4%B8%8B%E8%BD%BD&color=E0457B" alt="downloads"></a>
-  <a href="https://github.com/Camellia-stack/CamelliaReleases/stargazers"><img src="https://img.shields.io/github/stars/Camellia-stack/CamelliaReleases?style=flat-square&color=2A1F5C" alt="stars"></a>
-  <img src="https://img.shields.io/github/release-date/Camellia-stack/CamelliaReleases?style=flat-square&label=%E6%9B%B4%E6%96%B0&color=6b4ce0" alt="updated">
-</p>
-<p>
   <img src="https://img.shields.io/badge/iOS-26%2B-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS">
   <img src="https://img.shields.io/badge/macOS-Intel%20%7C%20Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS">
   <img src="https://img.shields.io/badge/Windows-%E6%A1%8C%E9%9D%A2%E7%89%88-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
@@ -28,7 +22,7 @@ iPhone · Mac · Windows 同一种审美
   <img src="https://img.shields.io/badge/%E9%9F%B3%E8%B4%A8-%E6%97%A0%E6%8D%9F%2024bit-4B3BB5?style=flat-square" alt="lossless">
 </p>
 
-[**下载**](#-下载) · [功能](#-功能) · [截图](#-截图) · [常见问题](#-常见问题)
+[**下载**](#-下载) · [功能](#-功能) · [常见问题](#-常见问题)
 
 </div>
 
@@ -66,20 +60,6 @@ iPhone · Mac · Windows 同一种审美
 | 界面 | 纯 SwiftUI，Liquid Glass，悬浮胶囊导航 + 迷你播放条 | 侧边栏音乐库 + 发现分组，底部整宽播放条 | 玻璃侧边栏，时段问候首页 |
 | 专属 | 锁屏、控制中心、耳机线控 | 17 个排行榜、36 个推荐歌单网格浏览 | **3D 封面流**：像翻唱片一样选专辑 |
 | 歌词 | 全屏歌词 + 翻译 | 全屏歌词 | 全屏歌词 + 翻译 |
-
-## 📸 截图
-
-<p align="center">
-  <img src="docs/ios-discover.jpg" width="200">
-  <img src="docs/ios-player.jpg" width="200">
-  <img src="docs/ios-lyrics.jpg" width="200">
-</p>
-<p align="center">
-  <img src="docs/win-coverflow.jpg" width="640"><br><sub>Windows 专属 · 封面流</sub>
-</p>
-<p align="center">
-  <img src="docs/mac-home.jpg" width="640"><br><sub>Mac · 主页</sub>
-</p>
 
 ## 📦 下载
 
